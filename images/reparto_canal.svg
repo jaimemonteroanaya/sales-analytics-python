@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+"http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="432pt" height="432pt" viewBox="0 0 432 432" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<defs>
+<style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+</defs>
+<g id="figure_1">
+<g id="patch_1">
+<path d="M 0 432 
+L 432 432 
+L 432 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+</g>
+<g id="axes_1">
+<g id="patch_2">
+<path d="M 227.8 70.1 
+C 192.8 70.1 158.8 81.9 131.5 103.7 
+C 104.1 125.5 84.9 155.9 77.0 190.0 
+C 69.2 224.1 73.1 259.9 88.2 291.4 
+C 103.2 323.0 128.6 348.5 160.0 363.8 
+L 227.8 224.8 
+z
+" style="fill: #1f77b4; stroke: #ffffff; stroke-linejoin: miter"/>
+</g>
+<g id="patch_3">
+<path d="M 160.0 363.8 
+C 182.8 374.9 207.9 380.3 233.2 379.4 
+C 258.5 378.5 283.1 371.4 305.1 358.8 
+C 327.0 346.1 345.4 328.3 358.9 306.9 
+C 372.3 285.4 380.3 261.0 382.1 235.8 
+L 227.8 224.8 
+z
+" style="fill: #ff7f0e; stroke: #ffffff; stroke-linejoin: miter"/>
+</g>
+<g id="patch_4">
+<path d="M 382.1 235.8 
+C 383.6 214.6 380.7 193.3 373.7 173.3 
+C 366.6 153.3 355.5 134.9 341.0 119.4 
+C 326.5 103.8 309.0 91.4 289.5 82.9 
+C 270.0 74.4 249.0 70.1 227.8 70.1 
+L 227.8 224.8 
+z
+" style="fill: #2ca02c; stroke: #ffffff; stroke-linejoin: miter"/>
+</g>
+<g id="matplotlib.axis_1"/>
+<g id="matplotlib.axis_2"/>
+<g id="text_1">
+<text style="font-size: 10px; font-family: 'Inter', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end" x="62.0" y="190.2" transform="rotate(-0 62.0 190.2)">Enterprise</text>
+</g>
+<g id="text_2">
+<text style="font-size: 10px; font-family: 'Inter', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="312.8" y="375.8" transform="rotate(-0 312.8 375.8)">Online</text>
+</g>
+<g id="text_3">
+<text style="font-size: 10px; font-family: 'Inter', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="352.3" y="112.4" transform="rotate(-0 352.3 112.4)">Partner</text>
+</g>
+<g id="text_4">
+<text style="font-size: 10px; font-family: 'Inter', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="137.3" y="207.5" transform="rotate(-0 137.3 207.5)">42.8%</text>
+</g>
+<g id="text_5">
+<text style="font-size: 10px; font-family: 'Inter', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="274.1" y="308.8" transform="rotate(-0 274.1 308.8)">31.1%</text>
+</g>
+<g id="text_6">
+<text style="font-size: 10px; font-family: 'Inter', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="295.7" y="165.2" transform="rotate(-0 295.7 165.2)">26.1%</text>
+</g>
+<g id="text_7">
+<text style="font-size: 12px; font-family: 'Inter', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="227.8" y="25.4" transform="rotate(-0 227.8 25.4)">Reparto del ingreso efectivo por canal</text>
+</g>
+</g>
+</g>
+</svg>
