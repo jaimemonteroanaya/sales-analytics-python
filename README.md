@@ -32,6 +32,21 @@ Everything lives in one class, `AnalizadorVentas` (`src/analizadorventas.py`):
 
 Grouping columns are checked against an allow-list (`CATEGORIAS_VALIDAS`), and every method that needs loaded data raises a clear error if it is called too early.
 
+## Skills shown
+
+Python · object-oriented programming · pandas (cleaning, `groupby`/`agg`, dates) · matplotlib (line and bar charts)
+
+## Project structure
+
+```
+├── data/
+│   └── ventas.csv                  635 sales orders
+├── src/
+│   └── analizadorventas.py         the AnalizadorVentas class
+├── images/                         charts shown above
+└── requirements.txt
+```
+
 ## Run it
 
 Requires Python 3.10+.
@@ -47,12 +62,8 @@ Charts are saved to `output/charts/` and the returns summary to `output/tables/`
 
 `data/ventas.csv` holds 635 orders from 2026 for a fictional B2B tech company. Each order has a date, region, channel, category, product, units, unit price, discount and a returned flag. It is a synthetic practice dataset, with a few missing values on purpose to exercise the cleaning step.
 
-## Skills shown
-
-Python · object-oriented programming · pandas (cleaning, `groupby`/`agg`, dates) · matplotlib (line and bar charts)
-
 ---
 
 Built by **Jaime Montero Anaya** as part of the *Programming II* course in the Bachelor in Business Analytics at Universidad Autónoma de Madrid. Code and comments are in Spanish.
 
-[LinkedIn](https://www.linkedin.com/in/jaime-montero-anaya-5b64b12a3)
+[LinkedIn](https://www.linkedin.com/in/jaime-montero-anaya-5b64b12a3) · [More projects](https://github.com/jaimemonteroanaya)
