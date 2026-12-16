@@ -245,93 +245,6 @@ class AnalizadorVentas:
 
         plt.show()
 
-    def visualizar_ingresos_mensuales_por_categoria(self, ruta_guardar: str | Path | None = None) -> None:
-        """Visualiza una línea por categoría con el ingreso efectivo de cada mes."""
-        if self.df is None:
-            raise ValueError("Primero debes ejecutar leer_datos() para cargar el DataFrame.")
-
-        # Agrupa por mes y categoría, y pasa las categorías a columnas (una línea cada una)
-        mensual = (
-            self.df.groupby([self.df["fecha"].dt.month, "categoria"])["ingreso_efectivo"]
-            .sum()
-            .unstack(fill_value=0)
-        )
-
-        fig, ax = plt.subplots(figsize=(8, 4))
-        for categoria in mensual.columns:
-            ax.plot(mensual.index, mensual[categoria], marker="o", label=categoria)
-        ax.set_title("Ingreso efectivo mensual por categoría")
-        ax.set_xlabel("Mes")
-        ax.set_ylabel("Ingreso efectivo (€)")
-        ax.set_xticks(range(1, 13))
-        ax.set_ylim(0, mensual.values.max() * 1.25)  # deja hueco arriba para la leyenda
-        ax.legend(loc="upper left", ncol=3)
-        ax.grid(True, linestyle="--", alpha=0.5)
-        fig.tight_layout()
-
-        if ruta_guardar:
-            fig.savefig(ruta_guardar)
-            print(f"Gráfico guardado en: {ruta_guardar}")
-
-        plt.show()
-
-    def visualizar_reparto_por_canal(self, ruta_guardar: str | Path | None = None) -> None:
-        """Visualiza un gráfico de sectores con el peso de cada canal en el ingreso efectivo."""
-        if self.df is None:
-            raise ValueError("Primero debes ejecutar leer_datos() para cargar el DataFrame.")
-
-        ingresos_canal = (
-            self.df.groupby("canal")["ingreso_efectivo"].sum().sort_values(ascending=False)
-        )
-
-        fig, ax = plt.subplots(figsize=(6, 6))
-        ax.pie(
-            ingresos_canal,
-            labels=ingresos_canal.index,
-            autopct="%1.1f%%",
-            startangle=90,
-            wedgeprops={"edgecolor": "white"},
-        )
-        ax.set_title("Reparto del ingreso efectivo por canal")
-        fig.tight_layout()
-
-        if ruta_guardar:
-            fig.savefig(ruta_guardar)
-            print(f"Gráfico guardado en: {ruta_guardar}")
-
-        plt.show()
-
-    def visualizar_descuento_vs_devolucion(self, ruta_guardar: str | Path | None = None) -> None:
-        """Visualiza barras agrupadas: descuento medio y porcentaje devuelto de cada producto."""
-        if self.df_devoluciones is None:
-            raise ValueError("Primero debes ejecutar calcular_porcentaje_devoluciones().")
-
-        productos = self.df_devoluciones.index
-        descuentos = self.df_devoluciones["descuento_medio"] * 100
-        porcentajes = self.df_devoluciones["percent_return"] * 100
-        posiciones = range(len(productos))
-        ancho = 0.4
-
-        fig, ax = plt.subplots(figsize=(8, 4))
-        # Desplaza cada serie media barra a la izquierda o a la derecha de su producto
-        ax.bar([p - ancho / 2 for p in posiciones], descuentos, width=ancho, label="Descuento medio")
-        ax.bar([p + ancho / 2 for p in posiciones], porcentajes, width=ancho, label="Porcentaje devuelto")
-        ax.set_xticks(list(posiciones))
-        ax.set_xticklabels(productos)
-        ax.set_title("Descuento medio y porcentaje devuelto por producto")
-        ax.set_xlabel("Producto")
-        ax.set_ylabel("Porcentaje (%)")
-        ax.tick_params(axis="x", rotation=30)
-        ax.legend()
-        ax.grid(axis="y", linestyle="--", alpha=0.5)
-        fig.tight_layout()
-
-        if ruta_guardar:
-            fig.savefig(ruta_guardar)
-            print(f"Gráfico guardado en: {ruta_guardar}")
-
-        plt.show()
-
     def _comprobar_categoria_valida(self, categoria: str) -> None:
         """Comprueba que la columna elegida esté dentro de CATEGORIAS_VALIDAS."""
         if categoria not in self.CATEGORIAS_VALIDAS:
@@ -357,10 +270,3 @@ if __name__ == "__main__":
     )
 
     analizador.visualizar_porcentaje_devoluciones(ruta_guardar=GRAFICOS / "porcentaje_devoluciones.png")
-
-    # Gráficas añadidas después de clase
-    analizador.visualizar_ingresos_mensuales_por_categoria(
-        ruta_guardar=GRAFICOS / "ingresos_mensuales_categoria.png"
-    )
-    analizador.visualizar_reparto_por_canal(ruta_guardar=GRAFICOS / "reparto_canal.png")
-    analizador.visualizar_descuento_vs_devolucion(ruta_guardar=GRAFICOS / "descuento_vs_devolucion.png")
