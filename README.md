@@ -1,6 +1,6 @@
 # Sales Analytics in Python
 
-An object-oriented Python class that loads, cleans and analyses a year of sales orders with **pandas**, and produces six charts with **matplotlib**.
+An object-oriented Python class that loads, cleans and analyses a year of sales orders with **pandas**, and produces three charts with **matplotlib**.
 
 ## What it answers
 
@@ -14,10 +14,7 @@ An object-oriented Python class that loads, cleans and analyses a year of sales 
 | | |
 |---|---|
 | ![Sales over time](images/evolucion_ventas.svg) | ![Revenue by region](images/ingresos_region.svg) |
-| ![Return rate by product](images/porcentaje_devoluciones.svg) | ![Monthly revenue by category](images/ingresos_mensuales_categoria.svg) |
-| ![Revenue by channel](images/reparto_canal.svg) | ![Discount vs return rate](images/descuento_vs_devolucion.svg) |
-
-The first three charts were built in class; the last three (monthly revenue by category, channel split, and discount vs. return rate by product) were added afterwards in the same style.
+| ![Return rate by product](images/porcentaje_devoluciones.svg) | |
 
 ## How it works
 
@@ -31,7 +28,7 @@ Everything lives in one class, `AnalizadorVentas` (`src/analizadorventas.py`):
 | Return rate and money lost per product | `calcular_porcentaje_devoluciones()` |
 | Console summaries, by category, region, channel or product | `mostrar_resumen_general()`, `resumir_por_categoria_valida()` |
 | Export the returns summary | `guardar_devoluciones_csv()` |
-| Charts | `visualizar_evolucion_ventas()`, `visualizar_ingresos_por_categoria_valida()`, `visualizar_porcentaje_devoluciones()`, `visualizar_ingresos_mensuales_por_categoria()`, `visualizar_reparto_por_canal()`, `visualizar_descuento_vs_devolucion()` |
+| Charts | `visualizar_evolucion_ventas()`, `visualizar_ingresos_por_categoria_valida()`, `visualizar_porcentaje_devoluciones()` |
 
 Grouping columns are checked against an allow-list (`CATEGORIAS_VALIDAS`), and every method that needs loaded data raises a clear error if it is called too early.
 
@@ -52,7 +49,7 @@ Charts are saved to `output/charts/` and the returns summary to `output/tables/`
 
 ## Skills shown
 
-Python · object-oriented programming · pandas (cleaning, `groupby`/`agg`, `unstack`, dates) · matplotlib (line, bar, grouped bar and pie charts)
+Python · object-oriented programming · pandas (cleaning, `groupby`/`agg`, dates) · matplotlib (line and bar charts)
 
 ---
 
